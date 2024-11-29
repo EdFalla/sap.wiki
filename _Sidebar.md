@@ -1,2 +1,1 @@
-# 1
-# 2
+[https://github.com/EdFalla/sap/wiki/ABAP-CDS](ABAP CDS)
